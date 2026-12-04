@@ -1,7 +1,10 @@
 ---
 # Leave the homepage title empty to use the site title
 title: ''
-summary: ''
+summary: >-
+  Academic website of Ignacio Urria Yáñez, PhD researcher
+  at TU Delft specialising in urban inequalities,
+  residential segregation and spatial analysis.
 date: 2022-10-24
 type: landing
 
@@ -15,13 +18,7 @@ sections:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: me
       text: |-
-        I am a researcher from Chile and currently a Ph.D. candidate in Urban Studies at the Department of Urbanism of TU Delft.
-
-        My research focuses on integrating multivariate, multiscale, and longitudinal methods to better understand the causes, patterns, and consequences of urban inequalities.
-
-        I am also interested in the role of time and space in the analysis of social stratification and how these concepts can be operationalised in urban analytics.
-
-        Please feel free to contact me if you are interested in collaborating!
+        I am Ignacio Urria Yáñez, an economist from Chile and a PhD candidate in Urban Studies at the Department of Urbanism of Delft University of Technology (TU Delft). My research focuses on integrating multivariate, multiscale, and longitudinal methods to better understand the causes, patterns, and consequences of urban inequalities. Please feel free to contact me if you are interested in collaborating!
         
       # Show a call-to-action button under your biography? (optional)
       button:
